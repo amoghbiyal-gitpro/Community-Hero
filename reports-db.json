@@ -1,0 +1,208 @@
+[
+  {
+    "id": "rep-1782381291743",
+    "title": "Severe Road Pothole",
+    "description": "Deep pothole",
+    "district": "Bengaluru Urban",
+    "category": "Infrastructure",
+    "priority": "Medium",
+    "status": "Reported",
+    "reporterName": "Sneha Joshi",
+    "createdAt": "2026-06-25T09:54:51.743Z",
+    "updatedAt": "2026-06-28T10:24:13.685Z",
+    "lat": 13.0329419,
+    "lng": 77.5273253,
+    "upvotes": 2,
+    "verifiedBy": [
+      "user-current",
+      "user-sneha"
+    ],
+    "falseFlags": 0,
+    "falseFlaggedBy": [],
+    "imageUrl": "https://images.unsplash.com/photo-1515162305285-0293e4767cc2?w=600&auto=format&fit=crop&q=80",
+    "aiAnalysis": "Report recorded. AI service is currently validating categorizations based on safety density profiles.",
+    "actionRequired": "Dispatch general service crew to evaluate and place warning indicators.",
+    "estimatedImpactPoints": 25,
+    "impactMetrics": {
+      "safetyImprovement": "Medium",
+      "co2SavingsKg": 0,
+      "affectedResidents": 150
+    },
+    "evidenceNotes": []
+  },
+  {
+    "id": "rep-1",
+    "title": "Severe Sewage & Main Clogging on Outer Ring Road (ORR)",
+    "description": "Monsoon deluge has caused massive sewage water clogging near Silk Board flyover entry. Slowing down bus transit lanes and commuter motorcyclists. Immediate risk of short circuiting from active power lines touching the rising water level.",
+    "district": "Bengaluru Urban",
+    "category": "Water & Leakage",
+    "priority": "High",
+    "status": "In Progress",
+    "reporterName": "Amogh Biyal",
+    "createdAt": "2026-06-20T15:43:47.496Z",
+    "updatedAt": "2026-06-27T19:10:34.077Z",
+    "lat": 12.9176,
+    "lng": 77.6244,
+    "upvotes": 39,
+    "verifiedBy": [
+      "user-dinesh",
+      "user-ananya",
+      "user-manav",
+      "user-sneha"
+    ],
+    "falseFlags": 0,
+    "falseFlaggedBy": [],
+    "imageUrl": "https://images.unsplash.com/photo-1510414842594-a61c69b5ae57?w=600&auto=format&fit=crop&q=80",
+    "aiAnalysis": "Severe arterial roadway flood threatening local transit grid connectivity and exposing pedestrians to high electrical hazard risks.",
+    "actionRequired": "Clean blockages in roadside storm drains and construct immediate drainage divergence gates.",
+    "estimatedImpactPoints": 45,
+    "impactMetrics": {
+      "safetyImprovement": "High",
+      "co2SavingsKg": 150,
+      "affectedResidents": 4500
+    },
+    "evidenceNotes": [
+      "Confirmed by Water and Sewerage Board crew on-site as of Monday afternoon.",
+      "Sub-surface drains reported completely silted with construction debris."
+    ]
+  },
+  {
+    "id": "rep-2",
+    "title": "Dangerous Pothole Craters on Bandra Reclamation Ramp",
+    "description": "Extremely deep potholes (approx 9 inches deep) have emerged on the main ramp of Western Express Highway leading down to Bandra Reclamation. Vehicles have to brake and swerve violently, posing severe safety concerns during night commutes.",
+    "district": "Mumbai Suburban",
+    "category": "Infrastructure",
+    "priority": "High",
+    "status": "Verified",
+    "reporterName": "Sneha Joshi",
+    "createdAt": "2026-06-21T15:43:47.497Z",
+    "updatedAt": "2026-06-27T19:06:15.940Z",
+    "lat": 19.0435,
+    "lng": 72.8422,
+    "upvotes": 50,
+    "verifiedBy": [
+      "user-manav",
+      "user-ananya",
+      "user-david",
+      "user-sneha"
+    ],
+    "falseFlags": 0,
+    "falseFlaggedBy": [],
+    "imageUrl": "https://images.unsplash.com/photo-1515162305285-0293e4767cc2?w=600&auto=format&fit=crop&q=80",
+    "aiAnalysis": "Active asphalt cratering on heavy-volume commuter flyovers, multiplying wheel-hub failures and high speed lane collision likelihood.",
+    "actionRequired": "Deploy rapid cold-mix paving units to seal targets and clean immediate surrounding grit.",
+    "estimatedImpactPoints": 35,
+    "impactMetrics": {
+      "safetyImprovement": "High",
+      "co2SavingsKg": 0,
+      "affectedResidents": 12000
+    },
+    "evidenceNotes": [
+      "Verified by 3 separate citizen upvotes on the mobile app.",
+      "Highlighted with a temporary barrier by traffic marshals."
+    ]
+  },
+  {
+    "id": "rep-3",
+    "title": "Rotting Commercial Trash Heap behind Karol Bagh Metro",
+    "description": "Over six large commercial plastic bins of organic and commercial food packaging dumped directly on the pedestrian corridor. Rotting for 5 days, attracting pests, and generating a massive odor that is turning away local market customers.",
+    "district": "New Delhi",
+    "category": "Waste Management",
+    "priority": "Medium",
+    "status": "Resolved",
+    "reporterName": "Amogh Biyal",
+    "createdAt": "2026-06-18T15:43:47.497Z",
+    "updatedAt": "2026-06-27T19:06:29.104Z",
+    "lat": 28.6442,
+    "lng": 77.1895,
+    "upvotes": 21,
+    "verifiedBy": [
+      "user-dinesh"
+    ],
+    "falseFlags": 1,
+    "falseFlaggedBy": [
+      "user-sneha"
+    ],
+    "imageUrl": "https://images.unsplash.com/photo-1530587191325-3db32d826c18?w=600&auto=format&fit=crop&q=80",
+    "aiAnalysis": "Biomedical/organic risk cluster adjacent to active shopping metro exit lanes, reducing retail commerce hygiene indicators.",
+    "actionRequired": "Coordinate with Municipal Corporation garbage trucks for comprehensive night cleanup and chemical washing.",
+    "estimatedImpactPoints": 30,
+    "impactMetrics": {
+      "safetyImprovement": "Medium",
+      "co2SavingsKg": 65,
+      "affectedResidents": 2500
+    },
+    "evidenceNotes": [
+      "Waste completely collected by municipal waste truck #ND-09."
+    ],
+    "resolutionText": "The municipal health squad deployed a heavy loader. All rotten material has been scooped, and the area has been disinfected using bleach powder.",
+    "resolvedAt": "2026-06-23T09:43:47.497Z",
+    "resolvedImageUrl": "https://images.unsplash.com/photo-1542838132-92c53300491e?w=600&auto=format&fit=crop&q=80"
+  },
+  {
+    "id": "rep-4",
+    "title": "Burned Out Core Streetlights inside Shivajinagar Public Park",
+    "description": "The main high-pressure sodium streetlight masts inside the childrens play sector are totally dark. Leads to pitch-black park slots after sunset, creating major security problems for elderly walks and families.",
+    "district": "Pune",
+    "category": "Safety & Lighting",
+    "priority": "Medium",
+    "status": "Verified",
+    "reporterName": "Elena Rostova",
+    "createdAt": "2026-06-22T15:43:47.497Z",
+    "updatedAt": "2026-06-27T19:10:47.637Z",
+    "lat": 18.5308,
+    "lng": 73.8475,
+    "upvotes": 10,
+    "verifiedBy": [
+      "user-sneha"
+    ],
+    "falseFlags": 0,
+    "falseFlaggedBy": [],
+    "imageUrl": "https://images.unsplash.com/photo-1540959733332-eab4deceeaf7?w=600&auto=format&fit=crop&q=80",
+    "aiAnalysis": "Lighting deficiency in public parks reducing safety indices. High potential for antisocial activity if unresolved.",
+    "actionRequired": "Replace legacy defective mercury lights with 120W smart high-efficiency solar-powered LED blocks.",
+    "estimatedImpactPoints": 25,
+    "impactMetrics": {
+      "safetyImprovement": "High",
+      "co2SavingsKg": 12,
+      "affectedResidents": 850
+    },
+    "evidenceNotes": []
+  },
+  {
+    "id": "rep-5",
+    "title": "Lifted Tram joint block near College Street Crossing",
+    "description": "A steel rail joint on the historical College street tram tracks has lifted by 2 inches, catching car tyres and scooter wheels. Drivers are forced to swerve abruptly onto footpaths to dodge it.",
+    "district": "Kolkata",
+    "category": "Public Transit",
+    "priority": "High",
+    "status": "Resolved",
+    "reporterName": "Manav Das",
+    "createdAt": "2026-06-22T21:43:47.497Z",
+    "updatedAt": "2026-06-23T13:43:47.497Z",
+    "lat": 22.5744,
+    "lng": 88.3629,
+    "upvotes": 15,
+    "verifiedBy": [
+      "user-dinesh",
+      "user-sneha"
+    ],
+    "falseFlags": 0,
+    "falseFlaggedBy": [],
+    "imageUrl": "https://images.unsplash.com/photo-1502082553048-f009c37129b9?w=600&auto=format&fit=crop&q=80",
+    "aiAnalysis": "Tramway physical warping compromising shared lane passenger safety and triggering severe two-wheeler stability issues.",
+    "actionRequired": "Dispatch tramways engineering team to grind joint flush or weld back-supports.",
+    "estimatedImpactPoints": 30,
+    "impactMetrics": {
+      "safetyImprovement": "High",
+      "co2SavingsKg": 5,
+      "affectedResidents": 6000
+    },
+    "evidenceNotes": [
+      "Welders on site resolved it by Monday morning."
+    ],
+    "resolutionText": "The tram engineering squad grounded down the elevated joint and welded secure supporting brackets. Fully tested and certified operational.",
+    "resolvedAt": "2026-06-23T13:43:47.497Z",
+    "resolvedImageUrl": "https://images.unsplash.com/photo-1541888946425-d81bb19240f5?w=600&auto=format&fit=crop&q=80"
+  }
+]

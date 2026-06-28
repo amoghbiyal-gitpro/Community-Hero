@@ -1,0 +1,6 @@
+{
+  "name": "Community Hero - Hyperlocal Problem Solver",
+  "description": "A collaborative platform enabling citizens to report, track, and resolve hyperlocal community issues like potholes or damages, empowered by AI-driven categorization, interactive mapping, and impact gamification.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
